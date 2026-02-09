@@ -1,0 +1,142 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(120deg, #1a002b, #0f2027);
+  color: white;
+  text-align: center;
+}
+
+header {
+  padding: 30px;
+  animation: slideDown 1.2s ease;
+}
+
+.glow h1 {
+  color: #ff4ecd;
+  text-shadow: 0 0 15px #ff4ecd, 0 0 30px #ff4ecd;
+}
+
+.card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  margin: 20px auto;
+  padding: 20px;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 20px;
+  animation: fadeUp 1s ease;
+}
+
+.playlist li {
+  list-style: none;
+  padding: 12px;
+  margin: 10px;
+  background: linear-gradient(90deg, #ff4ecd, #1db954);
+  color: black;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.playlist li:hover {
+  transform: scale(1.05);
+}
+
+.lyrics pre {
+  white-space: pre-wrap;
+  text-align: left;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.album-cover img {
+  width: 150px;
+  height: 150px;
+  border-radius: 15px;
+  transition: transform 1s ease;
+}
+
+.album-cover img.playing {
+  transform: rotate(360deg);
+}
+
+.apps a {
+  margin: 10px;
+  padding: 10px 18px;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  animation: pulse 2s infinite;
+}
+
+.top-artists div button {
+  margin: 8px;
+  padding: 10px 18px;
+  background: linear-gradient(90deg, #ff4ecd, #1db954);
+  border: none;
+  border-radius: 20px;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.top-artists div button:hover {
+  transform: scale(1.1);
+}
+
+/* Carousel */
+.carousel-container {
+  position: relative;
+  width: 250px;
+  height: 250px;
+  margin: 20px auto;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.6s ease;
+}
+
+.carousel-track img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255, 78, 205, 0.6);
+}
+
+/* Buttons */
+.prev, .next {
+  position: absolute;
+  top: 45%;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  border: none;
+  font-size: 24px;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+.prev:hover, .next:hover {
+  background: #ff4ecd;
+}
+
+#artist-name {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #1db954;
+}
+
+/* Animations */
+@keyframes fadeUp { from {opacity:0; transform: translateY(30px);} to {opacity:1; transform: translateY(0);} }
+@keyframes slideDown { from {opacity:0; transform: translateY(-40px);} to {opacity:1; transform: translateY(0);} }
+@keyframes pulse { 0% {box-shadow:0 0 5px #00c6ff;} 50% {box-shadow:0 0 20px #00c6ff;} 100% {box-shadow:0 0 5px #00c6ff;} }

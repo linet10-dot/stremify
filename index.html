@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vibe Music Ultimate</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="glow">
+  <h1>🎧 Vibe Music Ultimate</h1>
+  <p>Feel • Play • Sing • Explore</p>
+</header>
+
+<main>
+  <!-- Search Bar -->
+  <section class="search card">
+    <input type="text" id="search" placeholder="Search songs or artists..." onkeyup="filterSongs()">
+  </section>
+
+ <!-- Artist Carousel -->
+<section class="carousel card">
+  <h3>🌟 Featured Artists</h3>
+
+  <div class="carousel-container">
+    <button class="prev" onclick="prevSlide()">❮</button>
+
+    <div class="carousel-track">
+      <img src="images/nicki1.jpg" alt="Nicki Minaj">
+      <img src="images/doja1.jpg" alt="Doja Cat">
+      <img src="images/kendrick1.jpg" alt="Kendrick Lamar">
+    </div>
+
+    <button class="next" onclick="nextSlide()">❯</button>
+  </div>
+
+  <p id="artist-name">Nicki Minaj</p>
+</section>
+ 
+  <!-- Top Artists -->
+  <section class="top-artists card">
+    <h3>🔥 Top Artists</h3>
+    <div id="artists"></div>
+  </section>
+
+  <!-- Player -->
+  <section class="player card">
+    <div class="album-cover">
+      <img id="cover" src="images/nicki1.jpg" alt="Album Cover">
+    </div>
+    <h2 id="song-title">Select a song</h2>
+    <audio id="audio" controls></audio>
+  </section>
+
+  <!-- Playlist -->
+  <section class="playlist card">
+    <h3>🎵 Music List</h3>
+    <ul id="playlist"></ul>
+  </section>
+
+  <!-- Lyrics -->
+  <section class="lyrics card">
+    <h3>📝 Lyrics</h3>
+    <pre id="lyrics">Lyrics will appear here...</pre>
+  </section>
+
+  <!-- External Apps -->
+  <section class="apps card">
+    <h3>Listen on Other Apps</h3>
+    <a href="https://open.spotify.com" target="_blank">Spotify</a>
+    <a href="https://audiomack.com" target="_blank">Audiomack</a>
+    <a href="https://www.boomplay.com" target="_blank">Boomplay</a>
+    <a href="https://music.youtube.com" target="_blank">YouTube Music</a>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
